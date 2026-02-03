@@ -1,0 +1,5 @@
+{% macro appButton(params) %}
+    <button class="app-button{% if params.primary === 'true' %} app-button--primary{% endif %}{% if params.size %} app-button-size--{{ params.size }}{% endif %}">
+        {{ params.label }}
+    </button>
+{% endmacro %}

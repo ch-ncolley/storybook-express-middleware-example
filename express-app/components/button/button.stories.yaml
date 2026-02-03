@@ -1,0 +1,27 @@
+parameters:
+  server:
+    # TODO: If we used a custom indexer we could in theory parse infer this from the component name
+    id: "button"
+args:
+  label: "Button"
+argTypes:
+  label:
+    control: "text"
+  primary:
+    control: "boolean"
+  size:
+    control: "select"
+    options:
+    - "small"
+    - "large"
+stories:
+  - name: "Primary"
+    args:
+      primary: true
+  - name: "Secondary"
+  - name: "Large"
+    args:
+      size: "large"
+  - name: "Small"
+    args:
+      size: "small"

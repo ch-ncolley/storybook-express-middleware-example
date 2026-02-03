@@ -1,0 +1,24 @@
+parameters:
+  server:
+    # TODO: If we used a custom indexer we could in theory parse infer this from the component name
+    id: "header"
+args:
+  label: "asdasdas"
+argTypes:
+  label:
+    control: "text"
+  primary:
+    control: "boolean"
+  backgroundColor:
+    control: "color"
+  size:
+    control: "select"
+    options:
+    - "small"
+    - "medium"
+    - "large"
+stories:
+  - name: "Primary"
+    args:
+      primary: true
+  - name: "Secondary"

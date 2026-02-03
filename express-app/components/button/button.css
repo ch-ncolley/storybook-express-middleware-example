@@ -1,0 +1,21 @@
+.app-button {
+    color: black;
+    background: white;
+    border: 1px solid;
+    border-radius: 4px;
+    font-size: 1rem;
+    padding: 0.25em 0.4em;
+}
+
+.app-button--primary {
+    background: lightgreen;
+    color: white;
+}
+
+.app-button-size--large {
+    font-size: 1.5rem;
+}
+
+.app-button-size--small {
+    font-size: 0.8rem;
+}

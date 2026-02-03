@@ -1,0 +1,21 @@
+{
+  "name": "storybook-express-middleware-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "storybook-docs": "storybook dev --docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@storybook/addon-a11y": "^10.1.11",
+    "@storybook/server-webpack5": "^10.1.11",
+    "storybook": "^10.1.11"
+  }
+}

@@ -1,0 +1,13 @@
+{% extends "layout.njk" %}
+
+{% from "button/button.njk" import appButton %}
+{% from "header/header.njk" import appHeader %}
+
+{% block content %}
+    {% if id === "button" %}
+        {{ appButton(componentParams) }}
+    {% endif %}
+    {% if id === "header" %}
+        {{ appHeader(componentParams) }}
+    {% endif %}
+{% endblock %}
